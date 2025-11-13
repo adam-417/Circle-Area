@@ -1,0 +1,28 @@
+using System;
+
+public class Circle
+{
+    public double Radius { get; } // Public property to get the radius
+
+    public Circle(double radius)
+    {
+        Radius = radius;
+    }
+
+    public double CalculateArea()
+    {
+        return Math.PI * Radius * Radius;
+    }
+}
+
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        Circle myCircle = new Circle(1.5); // Create an instance of Circle and assign a radius
+
+        double area = myCircle.CalculateArea(); // Calculate the area
+
+        Console.WriteLine("Area of the circle is: " + area); // Print the area
+    }
+}
